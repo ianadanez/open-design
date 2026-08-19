@@ -1,0 +1,19 @@
+{
+  "candidateId": "46d10da4-81cb-4448-8e61-785581a9d4ce",
+  "projectId": "brand-nylab-44dc5e",
+  "runId": "49eb57e4-5c70-430e-a835-f3a0fc484daa",
+  "conversationId": "893b1a7d-6962-4baa-8e67-7e8826a11ac3",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1787098425411
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 1443,
+      "copied": true
+    }
+  ]
+}

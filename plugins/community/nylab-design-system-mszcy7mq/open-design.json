@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "nylab-design-system-mszcy7mq",
+  "title": "Nylab Design System",
+  "version": "0.1.0",
+  "description": "--- name: nylab-design-system description: Aplica la identidad dark-first de Nylab a interfaces, sitios, presentaciones y piezas digitales. user-invocable: true ---",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
